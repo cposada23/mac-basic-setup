@@ -1,0 +1,22 @@
+[project]
+name = "mac-setup-wizard"
+version = "0.1.0"
+description = "Setup wizard for macOS dev environment (Java, Node, Python)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "PySide6>=6.6.0",
+]
+
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.uv]
+
